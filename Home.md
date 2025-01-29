@@ -9,6 +9,12 @@ Going to try how to do a table on GitHub Wiki
 | --- | --- | ---|
 | Text 1 | Text 2 | Text 3 |
 
+### Creating a Mail Link
+[link text](mailto:mailid)
+eg.
+
+[Email me at](mailto:aureni9200@gmailcom)
+
 
 
  
