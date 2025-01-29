@@ -1,0 +1,14 @@
+# My First Technical Writing Training
+## Course taken from Udemy
+### Tried the h-heading options given
+#### Adding extra hashtags gives other heading fonts as well
+Going to try how to do a table on GitHub Wiki
+### Colum Syntax
+
+| Column 1 | Column 2 | Column 3 |
+| --- | --- | ---|
+| Text 1 | Text 2 | Text 3 |
+
+
+
+ 
