@@ -15,6 +15,13 @@ eg.
 
 [Email me at](mailto:aureni9200@gmailcom)
 
+### Creating Table of Contents
+syntax
+
+## Table of Contents
+1. [Heading](#Headings)
+2. [Topic 1](#Topic-1)
+
 
 
  
